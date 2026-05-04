@@ -1,0 +1,16 @@
+{
+  "name": "lsp_signature_vim_nil_repro",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@typescript/native-preview": "^7.0.0-dev.20260504.1",
+    "ts-pattern": "^5.9.0"
+  }
+}
